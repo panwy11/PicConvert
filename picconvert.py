@@ -427,15 +427,12 @@ class App(tk.Tk):
         tk.Frame(side, bg=self.BORDER, height=1).pack(
             fill="x", padx=10, pady=(14, 0))
 
+        # 中部弹性区：功能介绍卡居中填充空白
         mid = tk.Frame(side, bg=self.CARD)
         mid.pack(fill="both", expand=True)
-
-        # 侧边栏底部：小提示卡
-        bottom = tk.Frame(side, bg=self.CARD)
-        bottom.pack(side="bottom", fill="x")
-        tip = tk.Frame(bottom, bg="#F3F7FC",
+        tip = tk.Frame(mid, bg="#F3F7FC",
                        highlightbackground=self.BORDER, highlightthickness=1)
-        tip.pack(fill="x", padx=10, pady=(6, 12))
+        tip.pack(pady=10)
         tk.Label(tip, text="功能介绍", bg="#F3F7FC", fg=self.PRIMARY,
                  font=self.font_bold).pack(fill="x", padx=10, pady=(8, 2),
                                            anchor="w")
